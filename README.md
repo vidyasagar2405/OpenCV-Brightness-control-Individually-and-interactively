@@ -21,3 +21,7 @@ This project demonstrates how to control the **brightness** and **darkness** of 
 1. Clone the repository:
    ```bash
    git clone https://github.com/<your-username>/OpenCV-Brightness-Control-Interactive.git
+
+
+## Demo Video
+https://youtu.be/EgMg0L0vbPw
